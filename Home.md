@@ -8,6 +8,7 @@
 
 * [Product attributes](wiki/Product-Attributes)
 * [Large dataset support](wiki/Large-Dataset)
+* [Customer Department feature Added](https://github.com/simpleinvoices/simpleinvoices/commit/556dc1d61f5ff2f1cb04c8658e40cf6765fd1c1a)
 
 ### Contributions - Code, Money and Resources
 
